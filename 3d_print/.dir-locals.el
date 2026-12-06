@@ -1,0 +1,1 @@
+((scad-mode . ((lsp-enable-file-watchers . nil))))
